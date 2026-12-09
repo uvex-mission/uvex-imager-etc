@@ -87,7 +87,7 @@ The ETC will automatically use the most recent CALDB version in uvex_imager_etc/
 .. code-block:: python
  
     from uvex_imager_etc.uvex import UVEX
-    uvex_old = UVEX(caldb='20260820_v0.1a')
+    uvex_old = UVEX(caldb='20261208_v1.0.0')
 
     etc_old = ETC(
         source=source,
